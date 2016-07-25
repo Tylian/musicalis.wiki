@@ -1,4 +1,4 @@
-# Musicalis: Dynamics of Sound
+# Musicalis: The Dynamics of Sound
 A music-based mod that will revolve around crafting magical instruments with various effects.
 
 ## Instrument Crafting
