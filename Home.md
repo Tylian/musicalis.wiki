@@ -15,8 +15,10 @@ Bronze
 Currently unsure how instruments will be crafted, and what "catalysts" are. Leaning towards crafting magic powder which is "mixed" with the base material.
 
 Instrument types:
-- Horns affect an area centered around the user after a charge up period, which can be released early for a lesser effect.
+- Horns affect an area centered around the caster after a charge up period, which can be released early for a lesser effect.
 - Flutes shoot a projectile.
+- Marimba: Random area(s) around caster.
+- Ocarina: ???
 
 Catalyst effects:
  - Grass: Breaks grass.
