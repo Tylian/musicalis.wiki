@@ -27,4 +27,4 @@ Catalyst effects:
 The mod will contain a resource called "Flow". Flow is a person's capability to utilize magic in the mod, and works like an overheat system. The more you use magic the more flow you get, and you can not have more than your maximum flow or you can't use magic.
 Flow's maximum will be increased as you use magic. The more you use magic, the more you'll be able to use magic. A person's flow will decrease by a percentage every tick, meaning the more flow you have the more frequent and powerful magic you can use.
 
-Current theory: Start with 20 flow. Flow will increase by 1 every time you use an amount equal to your maximum, and it doesn't have to be all at once.(edited)
+Current theory: Start with 20 flow. Flow will increase by 1 every time you use an amount equal to your maximum, and it doesn't have to be all at once.
